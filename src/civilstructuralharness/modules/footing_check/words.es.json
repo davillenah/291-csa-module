@@ -1,0 +1,13 @@
+{
+ "header": "| **Combinación** | **N total (kN)** | **eₓ / e_y (m)** | **Contacto** | **q máx. (kPa)** | **FS vuelco x** | **FS vuelco y** | **FS deslizamiento** | **Resultado** |",
+ "cases_header": "| **Estado de carga** | **N (kN)** | **Mₓ (kN·m)** | **M_y (kN·m)** | **Hₓ (kN)** | **H_y (kN)** |",
+ "contacts": {"full": "total", "partial": "parcial", "biaxial_partial": "parcial biaxial", "uplift": "levantamiento"},
+ "checks": {"bearing": "tensión en el suelo", "uplift": "levantamiento", "overturning": "vuelco", "sliding": "deslizamiento"},
+ "ok": "cumple",
+ "fail": "no cumple",
+ "matters": {
+  "fails": "La combinación {combination} no verifica: {checks}. Hay que agrandar la base, profundizarla o revisar las reacciones.",
+  "biaxial": "En la combinación {combination} las dos excentricidades sacan la resultante del núcleo central: la tensión máxima requiere el análisis del área de contacto, que este método no cubre.",
+  "scope": "Las combinaciones, sus factores, la tensión admisible, el coeficiente de rozamiento y los factores de seguridad son los declarados por el proyecto; los reglamentos CIRSOC elegidos (101, 102, 103, 201 y 301) aún no están en la biblioteca, por lo que no se toman de ellos. El dimensionamiento del hormigón armado de la base no forma parte de este cálculo."
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "title": "Inputs of footing-check",
+ "type": "object",
+ "properties": {
+  "combinations": {
+   "type": "object",
+   "properties": {
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "checks": {
+        "type": "string"
+       },
+       "factors": {
+        "type": "object",
+        "properties": {
+         "D": {
+          "type": "number"
+         },
+         "L": {
+          "type": "number"
+         },
+         "W": {
+          "type": "number"
+         }
+        },
+        "additionalProperties": false,
+        "required": [
+         "D"
+        ]
+       },
+       "name": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false,
+      "required": [
+       "checks",
+       "factors",
+       "name"
+      ]
+     }
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "items",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "footing": {
+   "type": "object",
+   "properties": {
+    "concrete_unit_weight_kn_m3": {
+     "type": "number"
+    },
+    "depth_m": {
+     "type": "number"
+    },
+    "length_m": {
+     "type": "number"
+    },
+    "soil_cover_m": {
+     "type": "number"
+    },
+    "tag": {
+     "type": "string"
+    },
+    "width_m": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "concrete_unit_weight_kn_m3",
+    "depth_m",
+    "length_m",
+    "soil_cover_m",
+    "tag",
+    "width_m"
+   ],
+   "additionalProperties": false
+  },
+  "load_cases": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "hx_kn": {
+      "type": "number"
+     },
+     "my_knm": {
+      "type": "number"
+     },
+     "n_kn": {
+      "type": "number"
+     },
+     "name": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "my_knm",
+     "n_kn",
+     "name"
+    ]
+   }
+  },
+  "safety": {
+   "type": "object",
+   "properties": {
+    "overturning_min": {
+     "type": "number"
+    },
+    "sliding_min": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "overturning_min",
+    "sliding_min",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "soil": {
+   "type": "object",
+   "properties": {
+    "allowable_pressure_kpa": {
+     "type": "number"
+    },
+    "friction_coefficient": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    },
+    "unit_weight_kn_m3": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "allowable_pressure_kpa",
+    "friction_coefficient",
+    "source",
+    "unit_weight_kn_m3"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "combinations",
+  "footing",
+  "load_cases",
+  "safety",
+  "soil"
+ ],
+ "additionalProperties": false
+}

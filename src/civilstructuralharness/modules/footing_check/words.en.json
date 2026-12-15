@@ -1,0 +1,13 @@
+{
+ "header": "| **Combination** | **Total N (kN)** | **eₓ / e_y (m)** | **Contact** | **Max. q (kPa)** | **SF overturning x** | **SF overturning y** | **SF sliding** | **Result** |",
+ "cases_header": "| **Load case** | **N (kN)** | **Mₓ (kN·m)** | **M_y (kN·m)** | **Hₓ (kN)** | **H_y (kN)** |",
+ "contacts": {"full": "full", "partial": "partial", "biaxial_partial": "biaxial partial", "uplift": "uplift"},
+ "checks": {"bearing": "soil pressure", "uplift": "uplift", "overturning": "overturning", "sliding": "sliding"},
+ "ok": "meets",
+ "fail": "fails",
+ "matters": {
+  "fails": "Combination {combination} fails: {checks}. The footing must be larger or deeper, or the reactions reviewed.",
+  "biaxial": "In combination {combination} both eccentricities take the resultant out of the kern: the maximum pressure needs the analysis of the contact area, which this method does not cover.",
+  "scope": "The combinations, their factors, the allowable pressure, the friction coefficient and the safety factors are those declared by the project; the CIRSOC regulations chosen (101, 102, 103, 201 and 301) are not in the library yet, so nothing is taken from them. The design of the reinforced concrete of the footing is not part of this calculation."
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "footing-check",
+  "version": "1.0.0",
+  "title": "Isolated footing check (CSA-MC-01)",
+  "question": "Under each declared combination of the column reactions, does the isolated footing keep the soil pressure within the allowable one and resist overturning, sliding and uplift?",
+  "covers": "rigid rectangular footings on soil with a linear pressure: the whole base in contact (biaxial kern) or one eccentricity outside the kern; combinations, allowable pressure, friction and safety factors declared by the project",
+  "entry_point": "civilstructuralharness.modules.footing_check.module:FootingCheckModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Fundaciones", "CSA-MC-01_Verificacion_de_bases"],
+    "en": ["01_Foundations", "CSA-MC-01_Footing_Check"]
+  },
+  "requires": [],
+  "publishes": ["structure.footing_checks"]
+}

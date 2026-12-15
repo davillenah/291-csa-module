@@ -1,0 +1,11 @@
+{
+ "id": "example-steel-shed",
+ "discipline": "civil-structural",
+ "system_type": "industrial",
+ "modules": [
+  "footing-check"
+ ],
+ "publish": {},
+ "synthetic_data": true,
+ "imports": []
+}

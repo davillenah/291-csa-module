@@ -1,0 +1,15 @@
+{
+ "footing": {"tag": "B-1", "length_m": 2.0, "width_m": 1.6, "depth_m": 0.6, "soil_cover_m": 0.8, "concrete_unit_weight_kn_m3": 24},
+ "soil": {"unit_weight_kn_m3": 18, "allowable_pressure_kpa": 150, "friction_coefficient": 0.45, "source": "estudio de suelos del ejemplo (valores ficticios)"},
+ "safety": {"overturning_min": 1.5, "sliding_min": 1.5, "source": "criterio de diseño del ejemplo"},
+ "load_cases": [
+  {"name": "D", "n_kn": 120, "my_knm": 6},
+  {"name": "L", "n_kn": 60, "my_knm": 4},
+  {"name": "W", "n_kn": -45, "my_knm": 38, "hx_kn": 22}
+ ],
+ "combinations": {"source": "combinaciones declaradas para el ejemplo (ficticias)", "items": [
+  {"name": "S1", "factors": {"D": 1.0, "L": 1.0}, "checks": "service"},
+  {"name": "S2", "factors": {"D": 1.0, "L": 0.75, "W": 0.75}, "checks": "service"},
+  {"name": "E1", "factors": {"D": 0.9, "W": 1.0}, "checks": "stability"}
+ ]}
+}

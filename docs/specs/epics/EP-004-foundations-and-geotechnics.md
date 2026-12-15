@@ -1,5 +1,5 @@
 # EP-004 Foundations and geotechnics
-Harness: `291-csa-module` · Priority: 2 · Status: open
+Harness: `291-csa-module` · Priority: 2 · Status: in progress
 
 ## Goal
 Size foundations from soil data.
@@ -13,7 +13,7 @@ What belongs to another harness: it is reached only through the communication co
 
 ## Stories
 - [ ] `bearing-capacity` module.
-- [ ] `foundation-design` module.
+- [x] `footing-check` module, the soil check of `foundation-design` for isolated footings (CHG-001 keeps what is open).
 
 ## Source in EPC-291
 none: written for this harness. Ported once, as in `docs/adr/0006-port-from-epc-291.md`.
